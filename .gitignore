@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated local indexes & runtime logs
+data/chroma/
+data/bm25.pkl
+data/manifest.json
+data/*.tmp
+logs/
+
+# OS / editor noise
+.DS_Store

@@ -1,0 +1,3374 @@
+[
+  {
+    "mode": "dense",
+    "top_k": 3,
+    "total_questions": 50,
+    "hits": 48,
+    "hit_at_1": 0.72,
+    "recall_at_k": 0.96,
+    "mrr_at_k": 0.8267,
+    "precision_at_k": 0.46,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_2_v8.2.pptx:p33",
+          "Chapter_2_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p82",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p85"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "chapter3.pdf:p55",
+          "chapter3.pdf:p54"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "chapter3.pdf:p47",
+          "Chapter_3_v8.2.pptx:p42",
+          "Chapter_3_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "chapter3.pdf:p129",
+          "chapter3.pdf:p126",
+          "chapter3.pdf:p128"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "chapter3.pdf:p86",
+          "Chapter_3_v8.2.pptx:p86"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "Chapter_1_v8.2.pptx:p32",
+          "Chapter_4_v8.2.pptx:p31"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p70",
+          "Chapter_4_v8.2.pptx:p2"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p94"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p33",
+          "revision.pdf:p1",
+          "Chapter_7_v8.2.pptx:p15"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p25",
+          "Chapter_7_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "chapter3.pdf:p130",
+          "Chapter_3_v8.2.pptx:p130"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p2",
+          "chapter3.pdf:p83",
+          "05-01-2026_lab - Copy.pdf:p5"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p5"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "Chapter_4_v8.2.pptx:p34",
+          "Chapter_1_v8.2.pptx:p79"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p4",
+          "23-03-2026_lab_new.pdf:p4",
+          "23-03-2026_lab_new.pdf:p5"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1",
+          "chapter3.pdf:p8"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p53",
+          "Chapter_2_v8.2.pptx:p49",
+          "revision.pdf:p4"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27",
+          "chapter3.pdf:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p7",
+          "revision.pdf:p8",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_3_v8.2.pptx:p122"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p22"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p38"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p73",
+          "Chapter_4_v8.2.pptx:p72"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p88",
+          "Chapter_4_v8.2.pptx:p85",
+          "Chapter_5_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_6_v8.2.pptx:p87",
+          "Chapter_5_v8.2.pptx:p59"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "cn23-02-26.pdf:p1"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p26"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_7_v8.2.pptx:p39"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p79"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p93",
+          "Chapter_1_v8.2.pptx:p10"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "Chapter_7_v8.2.pptx:p20",
+          "Chapter_6_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p41",
+          "Chapter_6_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p54",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p46"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p78",
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_5_v8.2.pptx:p99"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_7_v8.2.pptx:p91",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "Chapter_1_v8.2.pptx:p87",
+          "Chapter_1_v8.2.pptx:p71"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p61",
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p123"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p89",
+          "Chapter_2_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p91",
+          "Chapter_2_v8.2.pptx:p101"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p100",
+          "Chapter_3_v8.2.pptx:p99",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p6",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "chapter3.pdf:p88"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "Chapter_1_v8.2.pptx:p43",
+          "Chapter_1_v8.2.pptx:p38"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "bm25",
+    "top_k": 3,
+    "total_questions": 50,
+    "hits": 46,
+    "hit_at_1": 0.72,
+    "recall_at_k": 0.92,
+    "mrr_at_k": 0.8133,
+    "precision_at_k": 0.4533,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_4_v8.2.pptx:p52",
+          "Chapter_2_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p82",
+          "Chapter_2_v8.2.pptx:p83"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "revision.pdf:p7",
+          "chapter3.pdf:p55"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p71",
+          "Chapter_3_v8.2.pptx:p76",
+          "chapter3.pdf:p76"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p128",
+          "chapter3.pdf:p128",
+          "chapter3.pdf:p129"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "cn19.pdf:p4",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "cn23-02-26.pdf:p1",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p67",
+          "Chapter_4_v8.2.pptx:p68"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p94",
+          "Chapter_5_v8.2.pptx:p95"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p30",
+          "revision.pdf:p1",
+          "Chapter_1_v8.2.pptx:p49"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p29",
+          "Chapter_7_v8.2.pptx:p23"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "cn23-02-26.pdf:p1",
+          "cn23-02-26.pdf:p3"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p2",
+          "05-01-2026_lab - Copy.pdf:p1",
+          "05-01-2026_lab - Copy.pdf:p3"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "Chapter_2_v8.2.pptx:p118",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "16-03-2026.pdf:p1",
+          "cn23-02-26.pdf:p3"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p34",
+          "23-03-2026_lab_new.pdf:p4",
+          "Chapter_5_v8.2.pptx:p37"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "revision.pdf:p4",
+          "revision.pdf:p4",
+          "Chapter_3_v8.2.pptx:p145"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "revision.pdf:p8",
+          "revision.pdf:p7",
+          "revision.pdf:p6"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_6_v8.2.pptx:p95"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p72",
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p87",
+          "Chapter_4_v8.2.pptx:p79",
+          "Chapter_4_v8.2.pptx:p3"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p59",
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_5_v8.2.pptx:p58"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p39",
+          "Chapter_6_v8.2.pptx:p18",
+          "Chapter_7_v8.2.pptx:p56"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p76"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p95",
+          "Chapter_6_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "chapter3.pdf:p50",
+          "Chapter_3_v8.2.pptx:p50"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p43",
+          "Chapter_7_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p46",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p53"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_7_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_2_v8.2.pptx:p99",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "revision.pdf:p3",
+          "revision.pdf:p3"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p59",
+          "Chapter_2_v8.2.pptx:p61"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "cn19.pdf:p10",
+          "cn19.pdf:p10"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p86",
+          "Chapter_2_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p96",
+          "Chapter_2_v8.2.pptx:p94"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p99",
+          "Chapter_3_v8.2.pptx:p100",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p1",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "revision.pdf:p2",
+          "Chapter_1_v8.2.pptx:p43"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "top_k": 3,
+    "total_questions": 50,
+    "hits": 47,
+    "hit_at_1": 0.7,
+    "recall_at_k": 0.94,
+    "mrr_at_k": 0.8167,
+    "precision_at_k": 0.4733,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_2_v8.2.pptx:p35",
+          "Chapter_2_v8.2.pptx:p33"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p82",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p84"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "chapter3.pdf:p55",
+          "chapter3.pdf:p54"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p71",
+          "chapter3.pdf:p47",
+          "Chapter_3_v8.2.pptx:p42"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "chapter3.pdf:p128",
+          "Chapter_3_v8.2.pptx:p128",
+          "chapter3.pdf:p126"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "chapter3.pdf:p86",
+          "cn19.pdf:p4"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "Chapter_1_v8.2.pptx:p32",
+          "cn23-02-26.pdf:p1"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p68",
+          "Chapter_4_v8.2.pptx:p2"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p94",
+          "Chapter_5_v8.2.pptx:p13"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "revision.pdf:p1",
+          "Chapter_6_v8.2.pptx:p33",
+          "Chapter_6_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p25",
+          "Chapter_7_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "16-03-2026.pdf:p1",
+          "chapter3.pdf:p130"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p5",
+          "05-01-2026_lab - Copy.pdf:p1",
+          "05-01-2026_lab - Copy.pdf:p1"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "cn23-02-26.pdf:p3",
+          "Chapter_4_v8.2.pptx:p34"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p4",
+          "Chapter_5_v8.2.pptx:p40",
+          "Chapter_5_v8.2.pptx:p39"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p4",
+          "Chapter_2_v8.2.pptx:p49",
+          "revision.pdf:p4"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27",
+          "chapter3.pdf:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p7",
+          "revision.pdf:p8",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_3_v8.2.pptx:p122"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p38"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p72",
+          "Chapter_4_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p87",
+          "Chapter_4_v8.2.pptx:p79",
+          "Chapter_4_v8.2.pptx:p88"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_5_v8.2.pptx:p59",
+          "Chapter_6_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "cn23-02-26.pdf:p1"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_6_v8.2.pptx:p39",
+          "Chapter_6_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p76"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p95",
+          "Chapter_6_v8.2.pptx:p93"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "Chapter_3_v8.2.pptx:p45",
+          "Chapter_7_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p43",
+          "Chapter_6_v8.2.pptx:p41"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p46",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p54"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_5_v8.2.pptx:p78",
+          "Chapter_7_v8.2.pptx:p69"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_2_v8.2.pptx:p14",
+          "Chapter_7_v8.2.pptx:p91"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "Chapter_1_v8.2.pptx:p67",
+          "Chapter_1_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p61",
+          "Chapter_2_v8.2.pptx:p123"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "revision.pdf:p5",
+          "cn19.pdf:p11"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p89",
+          "Chapter_2_v8.2.pptx:p86"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p94",
+          "Chapter_2_v8.2.pptx:p98"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p100",
+          "Chapter_3_v8.2.pptx:p99",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p6",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "Chapter_1_v8.2.pptx:p43",
+          "Chapter_1_v8.2.pptx:p40"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "dense",
+    "top_k": 6,
+    "total_questions": 50,
+    "hits": 49,
+    "hit_at_1": 0.72,
+    "recall_at_k": 0.98,
+    "mrr_at_k": 0.83,
+    "precision_at_k": 0.2933,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_2_v8.2.pptx:p33",
+          "Chapter_2_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p82",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p85"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "chapter3.pdf:p55",
+          "chapter3.pdf:p54"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "chapter3.pdf:p47",
+          "Chapter_3_v8.2.pptx:p42",
+          "Chapter_3_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "chapter3.pdf:p129",
+          "chapter3.pdf:p126",
+          "chapter3.pdf:p128"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "chapter3.pdf:p86",
+          "Chapter_3_v8.2.pptx:p86"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "Chapter_1_v8.2.pptx:p32",
+          "Chapter_4_v8.2.pptx:p31"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p70",
+          "Chapter_4_v8.2.pptx:p2"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p94"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p33",
+          "revision.pdf:p1",
+          "Chapter_7_v8.2.pptx:p15"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p25",
+          "Chapter_7_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "chapter3.pdf:p130",
+          "Chapter_3_v8.2.pptx:p130"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p2",
+          "chapter3.pdf:p83",
+          "05-01-2026_lab - Copy.pdf:p5"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p5"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "Chapter_4_v8.2.pptx:p34",
+          "Chapter_1_v8.2.pptx:p79"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p4",
+          "23-03-2026_lab_new.pdf:p4",
+          "23-03-2026_lab_new.pdf:p5"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1",
+          "chapter3.pdf:p8"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p53",
+          "Chapter_2_v8.2.pptx:p49",
+          "revision.pdf:p4"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27",
+          "chapter3.pdf:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "revision.pdf:p7",
+          "revision.pdf:p8",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_3_v8.2.pptx:p122"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p22"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p38"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p73",
+          "Chapter_4_v8.2.pptx:p72"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p88",
+          "Chapter_4_v8.2.pptx:p85",
+          "Chapter_5_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_6_v8.2.pptx:p87",
+          "Chapter_5_v8.2.pptx:p59"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "cn23-02-26.pdf:p1"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p26"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_7_v8.2.pptx:p39"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p79"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p93",
+          "Chapter_1_v8.2.pptx:p10"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "Chapter_7_v8.2.pptx:p20",
+          "Chapter_6_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p41",
+          "Chapter_6_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p54",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p46"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p78",
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_5_v8.2.pptx:p99"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_7_v8.2.pptx:p91",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "Chapter_1_v8.2.pptx:p87",
+          "Chapter_1_v8.2.pptx:p71"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": true,
+        "first_rank": 6,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p61",
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p123"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p43"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p89",
+          "Chapter_2_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p91",
+          "Chapter_2_v8.2.pptx:p101"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p100",
+          "Chapter_3_v8.2.pptx:p99",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p6",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 5,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "chapter3.pdf:p88"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "Chapter_1_v8.2.pptx:p43",
+          "Chapter_1_v8.2.pptx:p38"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "bm25",
+    "top_k": 6,
+    "total_questions": 50,
+    "hits": 48,
+    "hit_at_1": 0.72,
+    "recall_at_k": 0.96,
+    "mrr_at_k": 0.8233,
+    "precision_at_k": 0.3,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_4_v8.2.pptx:p52",
+          "Chapter_2_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p82",
+          "Chapter_2_v8.2.pptx:p83"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "revision.pdf:p7",
+          "chapter3.pdf:p55"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p71",
+          "Chapter_3_v8.2.pptx:p76",
+          "chapter3.pdf:p76"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p128",
+          "chapter3.pdf:p128",
+          "chapter3.pdf:p129"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "cn19.pdf:p4",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "cn23-02-26.pdf:p1",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p67",
+          "Chapter_4_v8.2.pptx:p68"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p94",
+          "Chapter_5_v8.2.pptx:p95"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": true,
+        "first_rank": 4,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p30",
+          "revision.pdf:p1",
+          "Chapter_1_v8.2.pptx:p49"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p29",
+          "Chapter_7_v8.2.pptx:p23"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "cn23-02-26.pdf:p1",
+          "cn23-02-26.pdf:p3"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p2",
+          "05-01-2026_lab - Copy.pdf:p1",
+          "05-01-2026_lab - Copy.pdf:p3"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "Chapter_2_v8.2.pptx:p118",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "16-03-2026.pdf:p1",
+          "cn23-02-26.pdf:p3"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p34",
+          "23-03-2026_lab_new.pdf:p4",
+          "Chapter_5_v8.2.pptx:p37"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p4",
+          "revision.pdf:p4",
+          "Chapter_3_v8.2.pptx:p145"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p8",
+          "revision.pdf:p7",
+          "revision.pdf:p6"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_6_v8.2.pptx:p95"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p35"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p72",
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p87",
+          "Chapter_4_v8.2.pptx:p79",
+          "Chapter_4_v8.2.pptx:p3"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p59",
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_5_v8.2.pptx:p58"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": false,
+        "first_rank": null,
+        "relevant_in_k": 0,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p39",
+          "Chapter_6_v8.2.pptx:p18",
+          "Chapter_7_v8.2.pptx:p56"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p76"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p95",
+          "Chapter_6_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "chapter3.pdf:p50",
+          "Chapter_3_v8.2.pptx:p50"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p43",
+          "Chapter_7_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p46",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p53"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_7_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p29"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_2_v8.2.pptx:p99",
+          "Chapter_2_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "revision.pdf:p3",
+          "revision.pdf:p3"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p59",
+          "Chapter_2_v8.2.pptx:p61"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "cn19.pdf:p10",
+          "cn19.pdf:p10"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": true,
+        "first_rank": 4,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p86",
+          "Chapter_2_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p96",
+          "Chapter_2_v8.2.pptx:p94"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p99",
+          "Chapter_3_v8.2.pptx:p100",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p1",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 6,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "revision.pdf:p2",
+          "Chapter_1_v8.2.pptx:p43"
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "hybrid",
+    "top_k": 6,
+    "total_questions": 50,
+    "hits": 50,
+    "hit_at_1": 0.7,
+    "recall_at_k": 1.0,
+    "mrr_at_k": 0.8383,
+    "precision_at_k": 0.3133,
+    "details": [
+      {
+        "id": "q01_gdpr_cookies",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p41",
+          "Chapter_2_v8.2.pptx:p35",
+          "Chapter_2_v8.2.pptx:p64"
+        ]
+      },
+      {
+        "id": "q02_p2p_distribution",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p82",
+          "revision.pdf:p5",
+          "Chapter_2_v8.2.pptx:p84"
+        ]
+      },
+      {
+        "id": "q03_rdt20_flaw",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p55",
+          "chapter3.pdf:p55",
+          "chapter3.pdf:p54"
+        ]
+      },
+      {
+        "id": "q04_gobackn_vs_sr",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p71",
+          "Chapter_3_v8.2.pptx:p76",
+          "chapter3.pdf:p44"
+        ]
+      },
+      {
+        "id": "q05_tcp_slow_start",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "chapter3.pdf:p128",
+          "Chapter_3_v8.2.pptx:p128",
+          "chapter3.pdf:p126"
+        ]
+      },
+      {
+        "id": "q06_wireshark_rtt",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn19.pdf:p8",
+          "chapter3.pdf:p86",
+          "cn19.pdf:p4"
+        ]
+      },
+      {
+        "id": "q07_rfc3439_buffering",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p33",
+          "Chapter_1_v8.2.pptx:p32",
+          "Chapter_1_v8.2.pptx:p47"
+        ]
+      },
+      {
+        "id": "q08_nat_controversy",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p69",
+          "Chapter_4_v8.2.pptx:p68",
+          "Chapter_4_v8.2.pptx:p67"
+        ]
+      },
+      {
+        "id": "q09_sdn_control_plane",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p6",
+          "Chapter_4_v8.2.pptx:p8",
+          "Chapter_5_v8.2.pptx:p80"
+        ]
+      },
+      {
+        "id": "q10_dijkstra_lsr",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p5",
+          "Chapter_5_v8.2.pptx:p94",
+          "Chapter_5_v8.2.pptx:p13"
+        ]
+      },
+      {
+        "id": "q11_csmacd_efficiency",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "revision.pdf:p1",
+          "Chapter_6_v8.2.pptx:p33",
+          "Chapter_6_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q12_80211_rts_cts",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p28",
+          "Chapter_7_v8.2.pptx:p25",
+          "Chapter_7_v8.2.pptx:p30"
+        ]
+      },
+      {
+        "id": "q13_fifo_ipc",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1",
+          "fifo.pdf:p1"
+        ]
+      },
+      {
+        "id": "q14_pathchirp_bandwidth",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p4",
+          "16-03-2026.pdf:p1",
+          "chapter3.pdf:p130"
+        ]
+      },
+      {
+        "id": "q15_socket_port_8888",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p5",
+          "05-01-2026_lab - Copy.pdf:p1",
+          "05-01-2026_lab - Copy.pdf:p1"
+        ]
+      },
+      {
+        "id": "q16_multiclient_thread",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4",
+          "05-01-2026_lab - Copy.pdf:p4"
+        ]
+      },
+      {
+        "id": "q17_mininet_iperf",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "16-03-2026.pdf:p1",
+          "cn23-02-26.pdf:p3",
+          "16-03-2026.pdf:p1"
+        ]
+      },
+      {
+        "id": "q18_distance_vector_bellman",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "23-03-2026_lab_new.pdf:p4",
+          "23-03-2026_lab_new.pdf:p4",
+          "Chapter_5_v8.2.pptx:p34"
+        ]
+      },
+      {
+        "id": "q19_msgq_msgrcv",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p1",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q20_shared_memory_shmdt",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "IPC-Lab 1.pdf:p2",
+          "IPC-Lab 1.pdf:p3",
+          "IPC-Lab 1.pdf:p1"
+        ]
+      },
+      {
+        "id": "q21_http2_hol",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p4",
+          "Chapter_2_v8.2.pptx:p49",
+          "revision.pdf:p4"
+        ]
+      },
+      {
+        "id": "q22_udp_demux",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p6",
+          "Chapter_3_v8.2.pptx:p27",
+          "chapter3.pdf:p27"
+        ]
+      },
+      {
+        "id": "q23_rdt21_seq",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "revision.pdf:p7",
+          "revision.pdf:p8",
+          "revision.pdf:p8"
+        ]
+      },
+      {
+        "id": "q24_ecn_tos",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p136",
+          "chapter3.pdf:p136",
+          "Chapter_3_v8.2.pptx:p122"
+        ]
+      },
+      {
+        "id": "q25_longest_prefix_tcam",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p23",
+          "Chapter_4_v8.2.pptx:p19",
+          "Chapter_4_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q26_priority_scheduling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p36",
+          "Chapter_4_v8.2.pptx:p37",
+          "Chapter_4_v8.2.pptx:p38"
+        ]
+      },
+      {
+        "id": "q27_ipv6_tunneling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_4_v8.2.pptx:p74",
+          "Chapter_4_v8.2.pptx:p72",
+          "Chapter_4_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q28_match_plus_action",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p87",
+          "Chapter_4_v8.2.pptx:p79",
+          "Chapter_4_v8.2.pptx:p88"
+        ]
+      },
+      {
+        "id": "q29_dijkstra_complexity",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p29",
+          "Chapter_5_v8.2.pptx:p13",
+          "Chapter_5_v8.2.pptx:p14"
+        ]
+      },
+      {
+        "id": "q30_ospf_floods",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p60",
+          "Chapter_5_v8.2.pptx:p59",
+          "Chapter_6_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q31_bgp_policy",
+        "hit": true,
+        "first_rank": 3,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p74",
+          "Chapter_5_v8.2.pptx:p67",
+          "Chapter_5_v8.2.pptx:p73"
+        ]
+      },
+      {
+        "id": "q32_icmp_error",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_5_v8.2.pptx:p102",
+          "Chapter_4_v8.2.pptx:p43",
+          "cn23-02-26.pdf:p1"
+        ]
+      },
+      {
+        "id": "q33_slotted_aloha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p25",
+          "Chapter_6_v8.2.pptx:p26",
+          "Chapter_6_v8.2.pptx:p28"
+        ]
+      },
+      {
+        "id": "q34_bluetooth_polling",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_6_v8.2.pptx:p35",
+          "Chapter_6_v8.2.pptx:p39"
+        ]
+      },
+      {
+        "id": "q35_vlan_port_based",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p77",
+          "Chapter_6_v8.2.pptx:p78",
+          "Chapter_6_v8.2.pptx:p76"
+        ]
+      },
+      {
+        "id": "q36_tor_switch",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_6_v8.2.pptx:p91",
+          "Chapter_6_v8.2.pptx:p95",
+          "Chapter_6_v8.2.pptx:p62"
+        ]
+      },
+      {
+        "id": "q37_cdma_code",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p21",
+          "Chapter_3_v8.2.pptx:p45",
+          "Chapter_7_v8.2.pptx:p20"
+        ]
+      },
+      {
+        "id": "q38_80211_address4",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p32",
+          "Chapter_6_v8.2.pptx:p43",
+          "Chapter_6_v8.2.pptx:p41"
+        ]
+      },
+      {
+        "id": "q39_4g_mme_hss",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 3,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p46",
+          "Chapter_7_v8.2.pptx:p52",
+          "Chapter_7_v8.2.pptx:p54"
+        ]
+      },
+      {
+        "id": "q40_5g_sctp",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_7_v8.2.pptx:p65",
+          "Chapter_5_v8.2.pptx:p78",
+          "Chapter_7_v8.2.pptx:p69"
+        ]
+      },
+      {
+        "id": "q41_dos_bogus",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p64",
+          "Chapter_2_v8.2.pptx:p14",
+          "Chapter_7_v8.2.pptx:p91"
+        ]
+      },
+      {
+        "id": "q42_osi_presentation",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p86",
+          "Chapter_1_v8.2.pptx:p67",
+          "Chapter_1_v8.2.pptx:p87"
+        ]
+      },
+      {
+        "id": "q43_smtp_helo",
+        "hit": true,
+        "first_rank": 4,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p57",
+          "Chapter_2_v8.2.pptx:p61",
+          "Chapter_2_v8.2.pptx:p123"
+        ]
+      },
+      {
+        "id": "q44_dns_caching",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p74",
+          "revision.pdf:p5",
+          "cn19.pdf:p11"
+        ]
+      },
+      {
+        "id": "q45_bittorrent_tit_for_tat",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p88",
+          "Chapter_2_v8.2.pptx:p89",
+          "Chapter_2_v8.2.pptx:p86"
+        ]
+      },
+      {
+        "id": "q46_ott_cdn",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 1,
+        "top_retrieved": [
+          "Chapter_2_v8.2.pptx:p104",
+          "Chapter_2_v8.2.pptx:p94",
+          "Chapter_2_v8.2.pptx:p98"
+        ]
+      },
+      {
+        "id": "q47_tcp_rwnd_flow",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 4,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p100",
+          "Chapter_3_v8.2.pptx:p99",
+          "chapter3.pdf:p100"
+        ]
+      },
+      {
+        "id": "q48_scapy_icmp",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "cn23-02-26.pdf:p5",
+          "cn23-02-26.pdf:p6",
+          "cn23-02-26.pdf:p6"
+        ]
+      },
+      {
+        "id": "q49_estimated_rtt_alpha",
+        "hit": true,
+        "first_rank": 1,
+        "relevant_in_k": 6,
+        "top_retrieved": [
+          "Chapter_3_v8.2.pptx:p87",
+          "chapter3.pdf:p87",
+          "cn19.pdf:p8"
+        ]
+      },
+      {
+        "id": "q50_hierarchical_isp_n2",
+        "hit": true,
+        "first_rank": 2,
+        "relevant_in_k": 2,
+        "top_retrieved": [
+          "Chapter_1_v8.2.pptx:p39",
+          "Chapter_1_v8.2.pptx:p43",
+          "Chapter_1_v8.2.pptx:p40"
+        ]
+      }
+    ]
+  }
+]

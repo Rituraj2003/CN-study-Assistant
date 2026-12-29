@@ -1,0 +1,382 @@
+[
+  {
+    "id": "q01_gdpr_cookies",
+    "query": "How does GDPR treat HTTP cookies and IP addresses as personal identifiers?",
+    "expected_sources": [{"source_file": "Chapter_2_v8.2.pptx", "page": 41}],
+    "expected_concepts": ["GDPR", "cookies", "online identifiers", "IP addresses"]
+  },
+  {
+    "id": "q02_p2p_distribution",
+    "query": "Why does P2P file distribution scale better than client-server distribution?",
+    "expected_sources": [
+      {"source_file": "revision.pdf", "page": 5},
+      {"source_file": "Chapter_2_v8.2.pptx", "page": 83},
+      {"source_file": "Chapter_2_v8.2.pptx", "page": 84},
+      {"source_file": "Chapter_2_v8.2.pptx", "page": 85}
+    ],
+    "expected_concepts": ["upload capacity", "NF/us", "peer redistribution"]
+  },
+  {
+    "id": "q03_rdt20_flaw",
+    "query": "What is the fatal flaw in rdt2.0 when ACK or NAK packets are corrupted?",
+    "expected_sources": [
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 55},
+      {"source_file": "chapter3.pdf", "page": 55}
+    ],
+    "expected_concepts": ["corrupted ACK/NAK", "duplicate packet", "sequence numbers"]
+  },
+  {
+    "id": "q04_gobackn_vs_sr",
+    "query": "Compare Go-Back-N and Selective Repeat pipelined reliable data transfer.",
+    "expected_sources": [
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 76},
+      {"source_file": "chapter3.pdf", "page": 76},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 77},
+      {"source_file": "chapter3.pdf", "page": 77}
+    ],
+    "expected_concepts": ["cumulative ACK", "individual ACK", "retransmission", "receiver buffer"]
+  },
+  {
+    "id": "q05_tcp_slow_start",
+    "query": "How do TCP slow start and congestion avoidance adjust cwnd?",
+    "expected_sources": [
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 127},
+      {"source_file": "chapter3.pdf", "page": 127},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 128},
+      {"source_file": "chapter3.pdf", "page": 128}
+    ],
+    "expected_concepts": ["cwnd", "exponential growth", "ssthresh", "linear increase"]
+  },
+  {
+    "id": "q06_wireshark_rtt",
+    "query": "How do you plot TCP RTT for captured segments in Wireshark?",
+    "expected_sources": [{"source_file": "cn19.pdf", "page": 8}],
+    "expected_concepts": ["Wireshark", "Round Trip Time Graph", "TCP segment"]
+  },
+  {
+    "id": "q07_rfc3439_buffering",
+    "query": "What is the RFC 3439 rule of thumb for router queue buffering?",
+    "expected_sources": [{"source_file": "Chapter_4_v8.2.pptx", "page": 33}],
+    "expected_concepts": ["RFC 3439", "RTT", "link capacity C", "RTT * C"]
+  },
+  {
+    "id": "q08_nat_controversy",
+    "query": "Why has Network Address Translation (NAT) been controversial in layered architecture?",
+    "expected_sources": [{"source_file": "Chapter_4_v8.2.pptx", "page": 69}],
+    "expected_concepts": ["layer 3", "port number manipulation", "end-to-end argument", "IPv6"]
+  },
+  {
+    "id": "q09_sdn_control_plane",
+    "query": "How does a Software-Defined Networking (SDN) remote controller manage router forwarding tables?",
+    "expected_sources": [
+      {"source_file": "Chapter_4_v8.2.pptx", "page": 8},
+      {"source_file": "Chapter_5_v8.2.pptx", "page": 80}
+    ],
+    "expected_concepts": ["remote controller", "forwarding table", "control plane", "data plane"]
+  },
+  {
+    "id": "q10_dijkstra_lsr",
+    "query": "How does Link-State Routing use LSAs and Dijkstra's algorithm?",
+    "expected_sources": [
+      {"source_file": "23-03-2026_lab_new.pdf", "page": 5},
+      {"source_file": "Chapter_5_v8.2.pptx", "page": 13},
+      {"source_file": "Chapter_5_v8.2.pptx", "page": 14}
+    ],
+    "expected_concepts": ["LSA", "Dijkstra", "shortest path", "link cost"]
+  },
+  {
+    "id": "q11_csmacd_efficiency",
+    "query": "What determines CSMA/CD efficiency in terms of propagation delay and transmission time?",
+    "expected_sources": [{"source_file": "Chapter_6_v8.2.pptx", "page": 33}],
+    "expected_concepts": ["Tprop", "ttrans", "CSMA/CD efficiency"]
+  },
+  {
+    "id": "q12_80211_rts_cts",
+    "query": "How does IEEE 802.11 avoid wireless collisions by reserving the channel?",
+    "expected_sources": [{"source_file": "Chapter_7_v8.2.pptx", "page": 30}],
+    "expected_concepts": ["RTS", "CTS", "channel reservation", "hidden terminal"]
+  },
+  {
+    "id": "q13_fifo_ipc",
+    "query": "How does FIFO named pipe IPC work between client and server processes in C?",
+    "expected_sources": [
+      {"source_file": "IPC-Lab 1.pdf", "page": 1},
+      {"source_file": "fifo.pdf", "page": 1}
+    ],
+    "expected_concepts": ["FIFO", "named pipe", "mkfifo", "O_RDONLY", "O_WRONLY"]
+  },
+  {
+    "id": "q14_pathchirp_bandwidth",
+    "query": "Which tool and command is used in the lab to measure available bandwidth without saturating the link?",
+    "expected_sources": [{"source_file": "cn23-02-26.pdf", "page": 4}],
+    "expected_concepts": ["pathchirp", "pathchirp_rcv", "available bandwidth"]
+  },
+  {
+    "id": "q15_socket_port_8888",
+    "query": "In the UNIX socket arithmetic server lab, which port number and buffer size are defined in the C code?",
+    "expected_sources": [
+      {"source_file": "05-01-2026_lab - Copy.pdf", "page": 1},
+      {"source_file": "05-01-2026_lab - Copy.pdf", "page": 2},
+      {"source_file": "05-01-2026_lab - Copy.pdf", "page": 4}
+    ],
+    "expected_concepts": ["PORT 8888", "BUFFER_SIZE 256", "socket"]
+  },
+  {
+    "id": "q16_multiclient_thread",
+    "query": "How does the single-server multiple-clients socket assignment handle concurrent clients without terminating?",
+    "expected_sources": [
+      {"source_file": "05-01-2026_lab - Copy.pdf", "page": 4},
+      {"source_file": "05-01-2026_lab - Copy.pdf", "page": 5}
+    ],
+    "expected_concepts": ["separate thread", "multiple clients", "server_multi"]
+  },
+  {
+    "id": "q17_mininet_iperf",
+    "query": "Which Linux commands are used during iperf traffic in the 1-switch 4-host Mininet lab topology?",
+    "expected_sources": [{"source_file": "16-03-2026.pdf", "page": 1}],
+    "expected_concepts": ["iperf", "ifconfig", "netstat", "tcpdump"]
+  },
+  {
+    "id": "q18_distance_vector_bellman",
+    "query": "Which algorithm does Distance Vector routing use and what do routers exchange with neighbors?",
+    "expected_sources": [
+      {"source_file": "23-03-2026_lab_new.pdf", "page": 4},
+      {"source_file": "Chapter_5_v8.2.pptx", "page": 35}
+    ],
+    "expected_concepts": ["Bellman-Ford", "distance vector", "neighbors"]
+  },
+  {
+    "id": "q19_msgq_msgrcv",
+    "query": "How does POSIX/System V message queuing receive messages with msgrcv in the IPC lab?",
+    "expected_sources": [{"source_file": "IPC-Lab 1.pdf", "page": 2}],
+    "expected_concepts": ["msgrcv", "msgid", "message queue"]
+  },
+  {
+    "id": "q20_shared_memory_shmdt",
+    "query": "Which functions detach and control a shared memory segment after IPC communication?",
+    "expected_sources": [{"source_file": "IPC-Lab 1.pdf", "page": 3}],
+    "expected_concepts": ["shmdt", "shmctl", "shared memory"]
+  },
+  {
+    "id": "q21_http2_hol",
+    "query": "Why does HTTP/2 still suffer from Head-of-Line blocking despite multiplexing streams?",
+    "expected_sources": [
+      {"source_file": "revision.pdf", "page": 4},
+      {"source_file": "Chapter_2_v8.2.pptx", "page": 49}
+    ],
+    "expected_concepts": ["HTTP/2", "Head-of-Line blocking", "TCP in-order delivery"]
+  },
+  {
+    "id": "q22_udp_demux",
+    "query": "Why does UDP demultiplexing use only destination port while TCP uses a 4-tuple?",
+    "expected_sources": [
+      {"source_file": "revision.pdf", "page": 6},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 25},
+      {"source_file": "chapter3.pdf", "page": 25}
+    ],
+    "expected_concepts": ["4-tuple", "destination port", "connectionless"]
+  },
+  {
+    "id": "q23_rdt21_seq",
+    "query": "Why does rdt2.1 introduce sequence numbers and how does it handle corrupted ACKs?",
+    "expected_sources": [
+      {"source_file": "revision.pdf", "page": 7},
+      {"source_file": "revision.pdf", "page": 8},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 57},
+      {"source_file": "chapter3.pdf", "page": 57}
+    ],
+    "expected_concepts": ["sequence numbers", "duplicate packets", "corrupted ACKs"]
+  },
+  {
+    "id": "q24_ecn_tos",
+    "query": "How does Explicit Congestion Notification (ECN) mark packets in the IP header ToS field?",
+    "expected_sources": [
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 136},
+      {"source_file": "chapter3.pdf", "page": 136}
+    ],
+    "expected_concepts": ["ECN", "ToS field", "ECE", "network-assisted"]
+  },
+  {
+    "id": "q25_longest_prefix_tcam",
+    "query": "How do routers implement longest prefix matching at line rate using TCAMs?",
+    "expected_sources": [{"source_file": "Chapter_4_v8.2.pptx", "page": 23}],
+    "expected_concepts": ["longest prefix matching", "TCAM", "forwarding table"]
+  },
+  {
+    "id": "q26_priority_scheduling",
+    "query": "How does priority packet scheduling classify and dequeue traffic in a router?",
+    "expected_sources": [{"source_file": "Chapter_4_v8.2.pptx", "page": 36}],
+    "expected_concepts": ["priority scheduling", "high priority queue", "header classification"]
+  },
+  {
+    "id": "q27_ipv6_tunneling",
+    "query": "How does IPv6-over-IPv4 tunneling carry IPv6 datagrams across IPv4-only routers?",
+    "expected_sources": [
+      {"source_file": "Chapter_4_v8.2.pptx", "page": 74},
+      {"source_file": "Chapter_4_v8.2.pptx", "page": 75}
+    ],
+    "expected_concepts": ["tunneling", "IPv6 inside IPv4", "encapsulation"]
+  },
+  {
+    "id": "q28_match_plus_action",
+    "query": "What is the generalized forwarding match-plus-action abstraction in SDN switches?",
+    "expected_sources": [
+      {"source_file": "Chapter_4_v8.2.pptx", "page": 79},
+      {"source_file": "Chapter_4_v8.2.pptx", "page": 88}
+    ],
+    "expected_concepts": ["match plus action", "generalized forwarding", "OpenFlow"]
+  },
+  {
+    "id": "q29_dijkstra_complexity",
+    "query": "What is the time complexity of Dijkstra's link-state algorithm in terms of n nodes?",
+    "expected_sources": [{"source_file": "Chapter_5_v8.2.pptx", "page": 29}],
+    "expected_concepts": ["O(n^2)", "n(n+1)/2", "route oscillations"]
+  },
+  {
+    "id": "q30_ospf_floods",
+    "query": "How does OSPF flood link-state advertisements across an autonomous system?",
+    "expected_sources": [{"source_file": "Chapter_5_v8.2.pptx", "page": 59}],
+    "expected_concepts": ["OSPF", "link-state advertisements", "directly over IP"]
+  },
+  {
+    "id": "q31_bgp_policy",
+    "query": "How does BGP enforce routing policy through selective path advertisements?",
+    "expected_sources": [{"source_file": "Chapter_5_v8.2.pptx", "page": 73}],
+    "expected_concepts": ["BGP", "policy", "path advertisement", "transit revenue"]
+  },
+  {
+    "id": "q32_icmp_error",
+    "query": "What network-level information and error reporting does ICMP provide between hosts and routers?",
+    "expected_sources": [{"source_file": "Chapter_5_v8.2.pptx", "page": 102}],
+    "expected_concepts": ["ICMP", "unreachable host", "echo request", "TTL expired"]
+  },
+  {
+    "id": "q33_slotted_aloha",
+    "query": "What are the assumptions and slot synchronization rules of Slotted ALOHA?",
+    "expected_sources": [{"source_file": "Chapter_6_v8.2.pptx", "page": 25}],
+    "expected_concepts": ["Slotted ALOHA", "equal size slots", "slot beginning"]
+  },
+  {
+    "id": "q34_bluetooth_polling",
+    "query": "What are the drawbacks of polling-based medium access used in Bluetooth?",
+    "expected_sources": [{"source_file": "Chapter_6_v8.2.pptx", "page": 35}],
+    "expected_concepts": ["polling", "Bluetooth", "single point of failure", "latency"]
+  },
+  {
+    "id": "q35_vlan_port_based",
+    "query": "How do port-based VLANs partition a single physical switch infrastructure?",
+    "expected_sources": [
+      {"source_file": "Chapter_6_v8.2.pptx", "page": 77},
+      {"source_file": "Chapter_6_v8.2.pptx", "page": 78}
+    ],
+    "expected_concepts": ["port-based VLAN", "traffic isolation", "virtual LAN"]
+  },
+  {
+    "id": "q36_tor_switch",
+    "query": "What role does a Top of Rack (TOR) switch play in datacenter networks?",
+    "expected_sources": [{"source_file": "Chapter_6_v8.2.pptx", "page": 91}],
+    "expected_concepts": ["Top of Rack", "server blades", "100G-400G Ethernet"]
+  },
+  {
+    "id": "q37_cdma_code",
+    "query": "How does CDMA allow a receiver to recover one sender's signal from summed channel data?",
+    "expected_sources": [{"source_file": "Chapter_7_v8.2.pptx", "page": 21}],
+    "expected_concepts": ["CDMA", "chipping code", "summed channel data"]
+  },
+  {
+    "id": "q38_80211_address4",
+    "query": "What are the 4 MAC address fields in an IEEE 802.11 wireless frame and when is Address 4 used?",
+    "expected_sources": [{"source_file": "Chapter_7_v8.2.pptx", "page": 32}],
+    "expected_concepts": ["Address 1", "Address 4", "ad hoc mode", "AP"]
+  },
+  {
+    "id": "q39_4g_mme_hss",
+    "query": "What are the roles of MME, S-GW, P-GW, and HSS in 4G LTE network architecture?",
+    "expected_sources": [
+      {"source_file": "Chapter_7_v8.2.pptx", "page": 52},
+      {"source_file": "Chapter_7_v8.2.pptx", "page": 53},
+      {"source_file": "Chapter_7_v8.2.pptx", "page": 54}
+    ],
+    "expected_concepts": ["MME", "S-GW", "HSS", "P-GW"]
+  },
+  {
+    "id": "q40_5g_sctp",
+    "query": "How does 5G adopt an SDN-like architecture separating user and control planes?",
+    "expected_sources": [{"source_file": "Chapter_7_v8.2.pptx", "page": 65}],
+    "expected_concepts": ["5G", "SDN-like", "STCP"]
+  },
+  {
+    "id": "q41_dos_bogus",
+    "query": "How does a Denial of Service (DoS) attack make server or bandwidth resources unavailable?",
+    "expected_sources": [{"source_file": "Chapter_1_v8.2.pptx", "page": 64}],
+    "expected_concepts": ["Denial of Service", "bogus traffic", "select target"]
+  },
+  {
+    "id": "q42_osi_presentation",
+    "query": "Which two layers exist in the ISO/OSI reference model that are not in the Internet protocol stack?",
+    "expected_sources": [{"source_file": "Chapter_1_v8.2.pptx", "page": 86}],
+    "expected_concepts": ["presentation layer", "session layer", "OSI model"]
+  },
+  {
+    "id": "q43_smtp_helo",
+    "query": "What commands appear in a sample SMTP email interaction such as HELO and MAIL FROM?",
+    "expected_sources": [{"source_file": "Chapter_2_v8.2.pptx", "page": 59}],
+    "expected_concepts": ["HELO", "MAIL FROM", "220", "250"]
+  },
+  {
+    "id": "q44_dns_caching",
+    "query": "How does DNS caching improve response time and what happens with TTL expiration?",
+    "expected_sources": [{"source_file": "Chapter_2_v8.2.pptx", "page": 74}],
+    "expected_concepts": ["DNS cache", "TTL", "authoritative"]
+  },
+  {
+    "id": "q45_bittorrent_tit_for_tat",
+    "query": "How does BitTorrent tit-for-tat unchoking encourage peers to upload chunks?",
+    "expected_sources": [{"source_file": "Chapter_2_v8.2.pptx", "page": 89}],
+    "expected_concepts": ["tit-for-tat", "optimistically unchokes", "top-four providers"]
+  },
+  {
+    "id": "q46_ott_cdn",
+    "query": "What CDN placement and streaming rate challenges do OTT video providers face?",
+    "expected_sources": [{"source_file": "Chapter_2_v8.2.pptx", "page": 104}],
+    "expected_concepts": ["OTT", "CDN node", "congested Internet"]
+  },
+  {
+    "id": "q47_tcp_rwnd_flow",
+    "query": "How does the TCP receiver use rwnd to implement flow control?",
+    "expected_sources": [
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 99},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 100},
+      {"source_file": "chapter3.pdf", "page": 99},
+      {"source_file": "chapter3.pdf", "page": 100}
+    ],
+    "expected_concepts": ["rwnd", "RcvBuffer", "flow control"]
+  },
+  {
+    "id": "q48_scapy_icmp",
+    "query": "How does the Python Scapy script in the lab craft and send a Layer 3 ICMP packet to 8.8.8.8?",
+    "expected_sources": [{"source_file": "cn23-02-26.pdf", "page": 6}],
+    "expected_concepts": ["Scapy", "ICMP", "8.8.8.8", "Layer 3"]
+  },
+  {
+    "id": "q49_estimated_rtt_alpha",
+    "query": "What is the TCP EstimatedRTT EWMA equation and typical alpha value (0.125)?",
+    "expected_sources": [
+      {"source_file": "cn19.pdf", "page": 8},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 87},
+      {"source_file": "Chapter_3_v8.2.pptx", "page": 88},
+      {"source_file": "chapter3.pdf", "page": 87},
+      {"source_file": "chapter3.pdf", "page": 88}
+    ],
+    "expected_concepts": ["EstimatedRTT", "SampleRTT", "alpha = 0.125"]
+  },
+  {
+    "id": "q50_hierarchical_isp_n2",
+    "query": "Why does connecting every access ISP directly to every other ISP fail to scale?",
+    "expected_sources": [
+      {"source_file": "revision.pdf", "page": 2},
+      {"source_file": "Chapter_1_v8.2.pptx", "page": 43}
+    ],
+    "expected_concepts": ["O(N^2)", "peering agreements", "hierarchical interconnection"]
+  }
+]
